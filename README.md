@@ -42,7 +42,7 @@
 - Demander à un habitant de vous **suivre** ou de retourner à ses occupations ; il accepte selon votre grade et votre relation.
 - **Demande en mariage** (si l’affinité est suffisante), annoncée à tout le serveur.
 - Avec votre époux ou épouse : proposer d’avoir un **enfant**, qui naît dans la colonie s’il y a de la place.
-- Demander son **numéro de téléphone** (avec MinePhone).
+- Demander son **numéro de téléphone** (avec Multimédia and More).
 
 ### 🏘️ Vie de colonie
 - Salutations spontanées et discussions entre habitants.
@@ -55,7 +55,7 @@
 - **Simple Voice Chat** (facultatif) : parlez aux habitants à la voix, avec transcription par un service configurable.
 - Synthèse vocale côté client avec **Piper** si installé, sinon les voix Windows ; test avec `/colonylifevoix`.
 
-### 📱 Intégration MinePhone
+### 📱 Intégration Multimédia and More
 - Les habitants ont un numéro, répondent aux **SMS**, décrochent et **appellent** d’eux-mêmes.
 - Fiche contact : colonie, métier, lieu de travail, situation.
 - `/colonylife annuaire` ajoute tous les habitants de vos colonies à vos contacts.
@@ -73,7 +73,7 @@
 | MineColonies | **Oui** | Les citoyens et colonies utilisés par le mod. |
 | Clé d’API IA | Pour le service hébergé par défaut | Le mod utilise par défaut l’API Groq; une autre URL compatible peut être configurée. |
 | Simple Voice Chat | Non | Entrée vocale des joueurs. |
-| MinePhone | Non | Contacts, appels/SMS, alertes et fonctions MineGram. |
+| Multimédia and More | Non | Contacts, appels/SMS, alertes et fonctions MineGram. |
 
 Les discussions IA envoient les messages à l’endpoint configuré. Configurez un service et une clé avant utilisation; une instance locale compatible peut être utilisée si elle est configurée.
 
@@ -83,7 +83,7 @@ Les discussions IA envoient les messages à l’endpoint configuré. Configurez 
 2. Téléchargez `colonylife-1.1.0.jar` depuis les [Releases](../../releases/latest).
 3. Placez le JAR dans `mods/` côté serveur **et** sur les clients concernés.
 4. Configurez l’endpoint IA et sa clé dans `config/colonylife-common.toml` avant d’utiliser les conversations.
-5. (Facultatif) Ajoutez Simple Voice Chat et/ou MinePhone pour leurs intégrations respectives.
+5. (Facultatif) Ajoutez Simple Voice Chat et/ou Multimédia and More pour leurs intégrations respectives.
 
 Pour une partie multijoueur, gardez les versions de Forge et des mods cohérentes entre serveur et clients.
 
@@ -108,7 +108,7 @@ Pour une partie multijoueur, gardez les versions de Forge et des mods cohérente
 | `/colonylife evenement <type>` | 2 | Lance un événement (`fete`, `dispute`, `reunion`, `veillee`, `ragots`). |
 | `/colonylife cle <clé>` | 3 | Configure la clé API. Ne partagez pas cette valeur dans le chat public. |
 | `/colonylife modele <modèle>` | 3 | Choisit le modèle IA configuré. |
-| `/colonylife annuaire` | Selon MinePhone | Ajoute des habitants aux contacts MinePhone lorsque les conditions du téléphone sont satisfaites. |
+| `/colonylife annuaire` | Selon Multimédia and More | Ajoute des habitants aux contacts Multimédia and More lorsque les conditions du téléphone sont satisfaites. |
 
 La commande `/colonylifevoix` est un test **client** des voix, et non une commande d’administration serveur.
 
@@ -163,22 +163,21 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 |---|---|---|
 | [La Papeterie - ArchitectureCraft](https://github.com/Bready214/LaPapeterie-ArchitectureCraft) | Bready | Portage 1.20.1 d'ArchitectureCraft : toits, colonnes, arches, fenêtres, escaliers… |
 | [La Papeterie - Casino](https://github.com/Bready214/LaPapeterie-Casino) | Bready | Jetons de casino et caisse de change pour MineVegas Casino. |
-| [La Papeterie - CinemaTV](https://github.com/Bready214/LaPapeterie-CinemaTV) | Bready | Écrans de cinéma et télévisions avec un OS intégré et un navigateur web. |
+| [La Papeterie - Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | Bready | Téléphones, ordinateurs, télévisions et écrans de cinéma avec un vrai navigateur (ex-Multimédia and More et Multimédia and More). |
 | [La Papeterie - ColonyLife](https://github.com/Bready214/LaPapeterie-ColonyLife) | Bready | Citoyens MineColonies vivants : discussions par IA, mémoire, affinité. |
 | [La Papeterie - EarthHudFix](https://github.com/Bready214/LaPapeterie-EarthHudFix) | Bready | Masque les lignes de debug d'Earth Platform quand l'écran F3 est fermé. |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
 | [La Papeterie - Electricity](https://github.com/Bready214/LaPapeterie-Electricity) | Bready | Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. |
-| [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
+| [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
 | [La Papeterie - FlenixRoads](https://github.com/Bready214/LaPapeterie-FlenixRoads) | Bready | Portage 1.20.1 de FlenixRoads : routes à hauteur variable, peintures au sol, trottoirs. |
 | [La Papeterie - MalisisDoors](https://github.com/Bready214/LaPapeterie-MalisisDoors) | Bready | Portage 1.20.1 de MalisisDoors : portes animées et coulissantes, rideaux, digicode… |
-| [La Papeterie - MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) | Bready | Téléphones fonctionnels : carte SIM, appels, messages, photos, store d'applications, MineChats. |
-| [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
-| [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
+| [La Papeterie - MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
+| [La Papeterie - NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
-| [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
-| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
-| [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
-| [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
+| [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
+| [La Papeterie - Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
+| [La Papeterie - WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
 ## 📄 Crédits et licence
 
