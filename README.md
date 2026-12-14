@@ -42,7 +42,7 @@
 - Demander à un habitant de vous **suivre** ou de retourner à ses occupations ; il accepte selon votre grade et votre relation.
 - **Demande en mariage** (si l’affinité est suffisante), annoncée à tout le serveur.
 - Avec votre époux ou épouse : proposer d’avoir un **enfant**, qui naît dans la colonie s’il y a de la place.
-- Demander son **numéro de téléphone** (avec Multimédia and More).
+- Demander son **numéro de téléphone** (avec MinePhone).
 
 ### 🏘️ Vie de colonie
 - Salutations spontanées et discussions entre habitants.
@@ -55,7 +55,7 @@
 - **Simple Voice Chat** (facultatif) : parlez aux habitants à la voix, avec transcription par un service configurable.
 - Synthèse vocale côté client avec **Piper** si installé, sinon les voix Windows ; test avec `/colonylifevoix`.
 
-### 📱 Intégration Multimédia and More
+### 📱 Intégration MinePhone
 - Les habitants ont un numéro, répondent aux **SMS**, décrochent et **appellent** d’eux-mêmes.
 - Fiche contact : colonie, métier, lieu de travail, situation.
 - `/colonylife annuaire` ajoute tous les habitants de vos colonies à vos contacts.
@@ -73,7 +73,7 @@
 | MineColonies | **Oui** | Les citoyens et colonies utilisés par le mod. |
 | Clé d’API IA | Pour le service hébergé par défaut | Le mod utilise par défaut l’API Groq; une autre URL compatible peut être configurée. |
 | Simple Voice Chat | Non | Entrée vocale des joueurs. |
-| Multimédia and More | Non | Contacts, appels/SMS, alertes et fonctions MineGram. |
+| MinePhone | Non | Contacts, appels/SMS, alertes et fonctions MineGram. |
 
 Les discussions IA envoient les messages à l’endpoint configuré. Configurez un service et une clé avant utilisation; une instance locale compatible peut être utilisée si elle est configurée.
 
@@ -83,7 +83,7 @@ Les discussions IA envoient les messages à l’endpoint configuré. Configurez 
 2. Téléchargez `colonylife-1.1.0.jar` depuis les [Releases](../../releases/latest).
 3. Placez le JAR dans `mods/` côté serveur **et** sur les clients concernés.
 4. Configurez l’endpoint IA et sa clé dans `config/colonylife-common.toml` avant d’utiliser les conversations.
-5. (Facultatif) Ajoutez Simple Voice Chat et/ou Multimédia and More pour leurs intégrations respectives.
+5. (Facultatif) Ajoutez Simple Voice Chat et/ou MinePhone pour leurs intégrations respectives.
 
 Pour une partie multijoueur, gardez les versions de Forge et des mods cohérentes entre serveur et clients.
 
@@ -108,7 +108,7 @@ Pour une partie multijoueur, gardez les versions de Forge et des mods cohérente
 | `/colonylife evenement <type>` | 2 | Lance un événement (`fete`, `dispute`, `reunion`, `veillee`, `ragots`). |
 | `/colonylife cle <clé>` | 3 | Configure la clé API. Ne partagez pas cette valeur dans le chat public. |
 | `/colonylife modele <modèle>` | 3 | Choisit le modèle IA configuré. |
-| `/colonylife annuaire` | Selon Multimédia and More | Ajoute des habitants aux contacts Multimédia and More lorsque les conditions du téléphone sont satisfaites. |
+| `/colonylife annuaire` | Selon MinePhone | Ajoute des habitants aux contacts MinePhone lorsque les conditions du téléphone sont satisfaites. |
 
 La commande `/colonylifevoix` est un test **client** des voix, et non une commande d’administration serveur.
 
